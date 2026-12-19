@@ -1,2 +1,3 @@
 nombreUsuario = input("Ingrese su nombre: ")
 print(f"¡Hola, {nombreUsuario}!")
+print("Bienvenido al programa, Mi nombre es Juan José Betancourt. Soy estudiante de Ingeniería de Sistemas en la Universidad Católica de Colombia y actualmente curso tercer semestre. Me considero una persona curiosa, responsable y comprometida con mi crecimiento personal y profesional. Me apasiona la tecnología, aprender cosas nuevas y encontrar soluciones a problemas mediante el pensamiento lógico.")
