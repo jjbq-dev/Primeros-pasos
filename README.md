@@ -37,7 +37,7 @@ El programa te pregunta tu nombre y responde con un saludo:
 
 ```
 Ingrese su nombre: Ana
-¡Hola, Ana!
+¡Hola, Ana!, bienvenido/a a nuestro programa de presentación.
 ```
 
 Después muestra una presentación.
